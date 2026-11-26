@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inclui+ </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="img/logo-inclui.jpg"
+            alt="Logo do Inclui+"
+            class="imagem-logo">
+            <h2>Inclui+</h2>
+        </div>
+
+        <button class="menu-mobile" id="menuMobile"
+            aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navegacao" id="navegacao">
+            <a href="index.html" class="ativo">Início</a>
+            <a href="#" data-funcao="mapa">Mapa</a>
+            <a href="#" data-funcao="tradutor">Tradutor</a>
+            <a href="#recursos">Recursos</a>
+        </nav>
+
+        <div class="barra-pesquisa">
+            <input
+            type="search"
+            placeholder="Pesquise aqui..."
+            aria-label="Pesquisar no Inclui+"
+    >
+    <button type="button" aria-label="Pesquisar">
+        <img src="img/lupa.png" alt="">
+    </button>
+</div>
+
+        <div class="perfil">
+            <img src="img/perfil-padrao.jpg"
+                alt="Foto de perfil do usuário">
+        </div>
+    </header>
+
+
+    <main>
+        <section class="banner">
+            <div class="conteudo-banner">
+                <h1>
+                    Mais inclusão,<br>
+                    mais liberdade!
+                </h1>
+
+                <p>
+                    Encontre lugares acessíveis, comunique-se
+                    com facilidade e faça parte de uma cidade
+                    inclusiva para todos.
+                </p>
+
+                <div class="botoes-banner">
+                    <button class="botao botao-principal"
+                        data-funcao="mapa">
+                        <img src="img/mapa.png"
+                            alt=""
+                            class="imagem-mapa">
+                        Ver mapa
+                    </button>
+
+                    <button class="botao botao-secundario"
+                        data-funcao="tradutor">
+                        Tradutor de Libras
+                    </button>
+                </div>
+            </div>
+
+            <div class="icone-acessibilidade">
+                <img src="img/inclusao-acessibilidade.jpg"
+                alt="Ilustrção de inclusão e acessibilidade">
+            </div>
+
+            <!--ondas -->
+            <svg class="ondas" viewBox="0 0 1200 250"
+                preserveAspectRatio="none"
+                aria-hidden="true">
+
+                <path
+                    d="M0,30 C60,35 55,150 150,170
+                    C260,220 300,80 400,120
+                    C470,145 500,165 520,145
+                    C550,120 580,95 600,97
+                    C620,95 750,195 660,135
+                    C700,165 730,145 800,120
+                    C900,80 940,220 1050,170
+                    C1140,150 1140,35 1200,30
+                    L1200,250 L0,250 Z"
+                    fill="#8da4bf" />
+                    
+                <!--linha-->
+                <path
+                d="M0,170 C90,140 120,250 190,225
+                C260,200 280,100 350,120
+                C420,140 430,190 500,190
+                C555,190 560,110 600,115
+                C640,110 645,190 700,190
+                C770,190 780,140 850,120
+                C920,100 940,200 1010,225
+                C1080,250 1110,140 1200,170"
+                fill="none"
+                stroke="#26364b"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+        </section>
+
+        <section class="recursos" id="recursos">
+            <h2>Recursos para todos:</h2>
+            <div class="cartoes">
+                <button class="cartao"
+                    data-funcao="mapa">
+
+                    <div class="icone-cartao">
+                        <img src="img/acessibilidade-cidade.png"
+                        alt="Símbolo de acessibilidade">
+                    </div>
+                    <h3>
+                        Acessibilidade<br>
+                        na Cidade
+                    </h3>
+
+                </button>
+
+                <button class="cartao"
+                    data-funcao="tradutor">
+
+                    <div class="ilustracao-libras">
+                        <img src="img/tradutor.png"
+                            alt="Símbolo de comunicação em Libras">
+                    </div>
+
+                    <h3>Tradutor</h3>
+
+                </button>
+
+                <button class="cartao"
+                    data-funcao="configuracoes">
+
+                    <div class="icone-cartao">
+                        <img src="img/configuracoes.png"
+                        alt="Símbolo de configurações">
+                    </div>
+
+                    <h3>
+                        Configurações<br>
+                        de Acessibilidade
+                    </h3>
+
+                </button>
+
+            </div>
+
+            <div class="mensagem-em-breve"
+                id="mensagemEmBreve"
+                role="status"
+                aria-live="polite"
+                hidden>
+
+                <span class="icone-mensagem">ℹ</span>
+
+                <div>
+                    <h3 id="tituloMensagem">
+                        Disponível em breve!
+                    </h3>
+
+                    <p id="textoMensagem"></p>
+                </div>
+
+                <button id="fecharMensagem"
+                    aria-label="Fechar mensagem">
+                    ✕
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>Inclui+ | pensando na acessibilidade e inclusão</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
